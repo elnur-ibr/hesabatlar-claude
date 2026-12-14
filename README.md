@@ -10,15 +10,17 @@ Hesabatlar-ı Claude-a qoşun və şirkətinizin uçotu barədə birbaşa söhb�
 
 ### Quraşdırma (kompüterdə)
 
-Heç nə yükləmək və ya klonlamaq lazım deyil.
+Heç nə yükləmək lazım deyil.
 
-1. Claude Desktop-da və ya [claude.ai](https://claude.ai) saytında **Customize → Plugins → Add → Add marketplace** açın.
-2. `elnur-ibr/hesabatlar-claude` yazın və **Hesabatlar** plaginini əlavə edin.
-3. Plaginin səhifəsində **Connectors** bölməsində Hesabatlar üçün **Connect** düyməsini basın.
-4. Hesabatlar hesabınıza daxil olun və icazə verin.
-5. Yeni söhbətdə yazın: «Hesabatlar-da şirkətlərimi göstər».
+1. **[Hesabatlar-ı Claude-a əlavə et](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Hesabatlar&connectorUrl=https%3A%2F%2Fhesabatlar.az%2Fmcp%2Fhesabatlar)** linkini açın və Claude hesabınıza daxil olun. Ad və ünvan artıq yazılmış olmalıdır.
+2. Əlavə etməni təsdiqləyin, sonra **Connect** düyməsini basın.
+3. Hesabatlar hesabınıza daxil olun və **İcazə ver** düyməsini basın.
+4. Yeni söhbətdə yazın: «Hesabatlar-da şirkətlərimi göstər».
 
-**Daha qısa yol:** [Hesabatlar-ı konnektor kimi əlavə et](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Hesabatlar&connectorUrl=https%3A%2F%2Fhesabatlar.az%2Fmcp%2Fhesabatlar). Bu yol yalnız bağlantını qurur, plaginin köməkçi təlimatı daxil deyil. İki yoldan birini seçin.
+**Link açılmırsa:** Claude-da **Plugins → Add → Add custom connector** seçin və bunları yazın:
+
+- Ad: `Hesabatlar`
+- Ünvan: `https://hesabatlar.az/mcp/hesabatlar`
 
 ### Telefonda
 
@@ -43,7 +45,7 @@ Heç nə yükləmək və ya klonlamaq lazım deyil.
 
 | Problem | Həll |
 |---|---|
-| Plagin var, amma Claude məlumatı görmür | Konnektorun qoşulduğunu yoxlayın, sonra yeni söhbət açın |
+| Claude Hesabatlar məlumatını görmür | Konnektorun qoşulduğunu yoxlayın, sonra yeni söhbət açın |
 | Konnektor əlavə olunmur | Pulsuz Claude planında yalnız bir fərdi konnektor ola bilər |
 | Team və ya Enterprise planında əlavə edə bilmirsiniz | Təşkilatın sahibindən (Owner) əlavə etməsini xahiş edin |
 | e-taxes sorğusu alınmır | Hesabatlar-da ASAN İmza ilə e-taxes sessiyasını yeniləyin |
@@ -58,15 +60,17 @@ Connect Hesabatlar to Claude and ask about your company's books in chat: balance
 
 ### Set up (on a computer)
 
-There is nothing to download or clone.
+There is nothing to download.
 
-1. In Claude Desktop or on [claude.ai](https://claude.ai), open **Customize → Plugins → Add → Add marketplace**.
-2. Enter `elnur-ibr/hesabatlar-claude`, then add the **Hesabatlar** plugin.
-3. On the plugin's page, under **Connectors**, click **Connect** for Hesabatlar.
-4. Log in to Hesabatlar and allow access.
-5. In a new chat, ask: "Show my companies in Hesabatlar."
+1. Open **[Add Hesabatlar to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Hesabatlar&connectorUrl=https%3A%2F%2Fhesabatlar.az%2Fmcp%2Fhesabatlar)** and sign in to your Claude account. The name and address should already be filled in.
+2. Confirm, then click **Connect**.
+3. Log in to Hesabatlar and click **İcazə ver** (Allow).
+4. In a new chat, ask: "Show my companies in Hesabatlar."
 
-**Shorter route:** [add Hesabatlar as a connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Hesabatlar&connectorUrl=https%3A%2F%2Fhesabatlar.az%2Fmcp%2Fhesabatlar). This sets up the connection only, without the plugin's onboarding skill. Use one route, not both.
+**If the link does not open the form:** in Claude, choose **Plugins → Add → Add custom connector** and enter:
+
+- Name: `Hesabatlar`
+- Address: `https://hesabatlar.az/mcp/hesabatlar`
 
 ### On your phone
 
@@ -91,12 +95,16 @@ Finish the steps above on a computer first. Then sign in to the Claude phone app
 
 | Problem | Fix |
 |---|---|
-| The plugin is there but Claude sees no data | Check that the connector is connected, then start a new chat |
+| Claude sees no Hesabatlar data | Check that the connector is connected, then start a new chat |
 | The connector cannot be added | A free Claude plan allows only one custom connector |
 | You cannot add it on a Team or Enterprise plan | Ask your organization's Owner to add it |
 | An e-taxes request fails | Renew the e-taxes session with ASAN İmza in Hesabatlar |
 
-### Claude Code
+### Claude Code plugin (technical users)
+
+This repository is also a Claude plugin marketplace. The plugin adds the same connection and a short onboarding skill. Installed from the app's Code view or the command line, it stays on that computer and does **not** reach the phone app. Use the connector above for that.
+
+In the app's Code view: **Plugins → Add → Add marketplace → Add from a repository**, paste `elnur-ibr/hesabatlar-claude`, click **Sync**, then **Add to this computer**. Or in a terminal:
 
 ```bash
 claude plugin marketplace add elnur-ibr/hesabatlar-claude
