@@ -12,10 +12,11 @@ Hesabatlar-ı Claude-a qoşun və şirkətinizin uçotu barədə birbaşa söhb�
 
 Heç nə yükləmək lazım deyil.
 
-1. **[Hesabatlar-ı Claude-a əlavə et](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Hesabatlar&connectorUrl=https%3A%2F%2Fhesabatlar.az%2Fmcp%2Fhesabatlar)** linkini açın və Claude hesabınıza daxil olun. Ad və ünvan artıq yazılmış olmalıdır.
-2. Əlavə etməni təsdiqləyin, sonra **Connect** düyməsini basın.
-3. Hesabatlar hesabınıza daxil olun və **İcazə ver** düyməsini basın.
-4. Yeni söhbətdə yazın: «Hesabatlar-da şirkətlərimi göstər».
+1. **[Hesabatlar-ı Claude-a əlavə et](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Hesabatlar&connectorUrl=https%3A%2F%2Fhesabatlar.az%2Fmcp%2Fhesabatlar)** linkini brauzerdə (məsələn, Chrome-da) açın və Claude hesabınıza daxil olun.
+2. Ünvanın `https://hesabatlar.az/mcp/hesabatlar` olduğunu yoxlayın və **Continue** basın. Qırmızı qeyd xəta deyil: Claude onu linklə açılan hər formada göstərir.
+3. Növbəti pəncərədə heç nəyi dəyişməyin, **Confirm and add** basın.
+4. **Connect** basın, Hesabatlar hesabınıza daxil olun və **İcazə ver** düyməsini basın.
+5. **Connected** yazısı görünəndə yeni söhbət açın və yazın: «Hesabatlar-da şirkətlərimi göstər».
 
 **Link açılmırsa:** Claude-da **Plugins → Add → Add custom connector** seçin və bunları yazın:
 
@@ -62,10 +63,11 @@ Connect Hesabatlar to Claude and ask about your company's books in chat: balance
 
 There is nothing to download.
 
-1. Open **[Add Hesabatlar to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Hesabatlar&connectorUrl=https%3A%2F%2Fhesabatlar.az%2Fmcp%2Fhesabatlar)** and sign in to your Claude account. The name and address should already be filled in.
-2. Confirm, then click **Connect**.
-3. Log in to Hesabatlar and click **İcazə ver** (Allow).
-4. In a new chat, ask: "Show my companies in Hesabatlar."
+1. Open **[Add Hesabatlar to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Hesabatlar&connectorUrl=https%3A%2F%2Fhesabatlar.az%2Fmcp%2Fhesabatlar)** in a browser such as Chrome and sign in to your Claude account.
+2. Check that the address is `https://hesabatlar.az/mcp/hesabatlar`, then click **Continue**. The red notice is not an error: Claude shows it on every form opened from a link.
+3. Change nothing in the next window and click **Confirm and add**.
+4. Click **Connect**, log in to Hesabatlar and click **İcazə ver** (Allow).
+5. When it says **Connected**, start a new chat and ask: "Show my companies in Hesabatlar."
 
 **If the link does not open the form:** in Claude, choose **Plugins → Add → Add custom connector** and enter:
 
