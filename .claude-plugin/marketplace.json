@@ -1,0 +1,17 @@
+{
+  "name": "hesabatlar",
+  "description": "Hesabatlar accounting and tax assistant for Azerbaijani companies.",
+  "owner": {
+    "name": "Hesabatlar",
+    "email": "info@hesabatlar.az",
+    "url": "https://hesabatlar.az"
+  },
+  "plugins": [
+    {
+      "name": "hesabatlar",
+      "source": "./plugins/hesabatlar",
+      "description": "Balances, receivables and payables, VAT checks, e-taxes mail and tax invoices from your Hesabatlar books.",
+      "category": "productivity"
+    }
+  ]
+}

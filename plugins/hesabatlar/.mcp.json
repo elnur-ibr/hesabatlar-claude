@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hesabatlar": {
+      "type": "http",
+      "url": "https://hesabatlar.az/mcp/hesabatlar"
+    }
+  }
+}

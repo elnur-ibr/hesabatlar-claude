@@ -1,0 +1,18 @@
+{
+  "name": "hesabatlar",
+  "displayName": "Hesabatlar",
+  "version": "1.0.0",
+  "description": "Accounting and tax assistant for Azerbaijani companies: cash and bank balances, receivables and payables, VAT declaration checks, e-taxes mail and tax invoices from your Hesabatlar books.",
+  "author": {
+    "name": "Hesabatlar",
+    "email": "info@hesabatlar.az",
+    "url": "https://hesabatlar.az"
+  },
+  "homepage": "https://hesabatlar.az",
+  "repository": "https://github.com/elnur-ibr/hesabatlar-claude",
+  "keywords": ["accounting", "tax", "vat", "e-taxes", "azerbaijan"],
+  "icon": "./assets/logo.jpg",
+  "documentationUrl": "https://github.com/elnur-ibr/hesabatlar-claude#readme",
+  "privacyPolicyUrl": "https://hesabatlar.az/privacy/en",
+  "termsOfServiceUrl": "https://hesabatlar.az/terms/en"
+}
